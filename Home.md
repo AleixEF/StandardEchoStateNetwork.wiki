@@ -1,5 +1,5 @@
 # Standard Echo State Network
-An Echo State Network (ESN) is a neural network capable to learn a signal and predict its imminent continuation.  
+An Echo State Network (ESN) is a neural network capable to learn a signal and predict its continuation.  
 
 This repository contains a Python package, "echo_state_network", with a single module named "esn.py". This module is entirely made of a class called "Echo State Network". The main goal of this documentation is to help the user to use the class. 
 

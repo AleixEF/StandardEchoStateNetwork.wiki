@@ -1,5 +1,7 @@
 # Standard Echo State Network
-This repository contains a Python package, "echo_state_network", with a single module named "esn.py". This module is entirely made of a class called "Echo State Network". The main goal of this documentation is to allow the user to generate an ESN object with the class and use it to predict the continuation of signals. 
+An Echo State Network (ESN) is a neural network capable to learn a signal and predict its imminent continuation.  
+
+This repository contains a Python package, "echo_state_network", with a single module named "esn.py". This module is entirely made of a class called "Echo State Network". The main goal of this documentation is to help the user to use the class. 
 
 ## The EchoStateNetwork class
 To understand the mathematical meaning of the different variables that will be mentioned, please see the file equations_doc.pdf included in this repository.
